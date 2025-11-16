@@ -1,0 +1,163 @@
+/* nunito */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+.div {
+    width: 1301px;
+    height: 628px;
+    gap: 84px;
+    margin-left: 50px;
+    display: flex;
+    justify-content: center;
+    border: 2px solid #00000013;
+margin-top: 20px;
+}
+
+.div__forst--img {
+    width: 578px;
+    height: 526px;
+    border-radius: 29px;
+}
+
+.div__second {
+    width: 639px;
+    height: 628px;
+
+
+}
+
+.div__second--tetx {
+    font-family: "Nunito", sans-serif;
+    font-size: 50px;
+    color: #2D2D2D;
+}
+
+.div__second--two {
+    width: 635px;
+    height: 159px;
+    border-radius: 18px;
+
+    margin-top: 15px;
+    border: 1px solid #00000013;
+}
+
+.fa-linux {
+    width: 45.92px;
+    height: 44.08px;
+    margin-top: 22.96px;
+    margin-left: 22.04px;
+    border: 1px solid #FFFFFF;
+    border-radius: 50%;
+    font-size: 40px;
+}
+
+.div__second--two--forst {
+    width: 487px;
+    height: 37px;
+    border-radius: 18px;
+    padding: 18px 16px;
+    gap: 26px;
+    color: #000000;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: 31px;
+}
+
+.div__second--paragref {
+    width: 487px;
+    height: 78px;
+    font-size: 20px;
+    font-family: "Nunito", sans-serif;
+    color: #404040;
+    font-weight: 500;
+    padding-left: 70px;
+}
+
+.div__second--three {
+    width: 635px;
+    height: 159px;
+    border-radius: 18px;
+ 
+    margin-top: 20px;
+    border: 1px solid #00000013;
+}
+
+.fa-suse {
+    width: 45.92px;
+    height: 44.08px;
+    margin-top: 22.96px;
+    margin-left: 22.04px;
+    border: 1px solid #FFFFFF;
+    border-radius: 50%;
+    font-size: 40px;
+}
+
+.div__second--three--three {
+    width: 487px;
+    height: 37px;
+    border-radius: 18px;
+    padding: 18px 16px;
+    gap: 26px;
+    color: #000000;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: 31px;
+}
+
+.div__second--three--paragref {
+    width: 487px;
+    height: 78px;
+    font-size: 20px;
+    font-family: "Nunito", sans-serif;
+    color: #404040;
+    font-weight: 500;
+    padding-left: 70px;
+}
+
+
+.div__second--four {
+    width: 635px;
+    height: 159px;
+    border-radius: 18px;
+
+    margin-top: 20px;
+    border: 1px solid #00000013;
+}
+
+.fa-bitcoin {
+    width: 45.92px;
+    height: 44.08px;
+    margin-top: 22.96px;
+    margin-left: 22.04px;
+    border: 1px solid #FFFFFF;
+    border-radius: 50%;
+    font-size: 40px;
+}
+
+.div__second--four--forst {
+    width: 487px;
+    height: 37px;
+    border-radius: 18px;
+    padding: 18px 16px;
+    gap: 26px;
+    color: #000000;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: 31px;
+}
+
+.div__second--four--paragref {
+    width: 487px;
+    height: 78px;
+    font-size: 20px;
+    font-family: "Nunito", sans-serif;
+    color: #404040;
+    font-weight: 500;
+    padding-left: 70px;
+}
